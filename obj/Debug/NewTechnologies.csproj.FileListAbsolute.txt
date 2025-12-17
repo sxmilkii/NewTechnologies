@@ -1,0 +1,81 @@
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe.config
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.pdb
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.g.cs
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\App.g.cs
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.cache
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.lref
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.baml
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.g.resources
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.Properties.Resources.resources
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.GenerateResource.cache
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.exe
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.pdb
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.dll
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.xml
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditRequestWindow.baml
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditRequestWindow.g.cs
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_Content.g.cs
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\App.baml
+C:\Users\User\source\repos\NewTechnologies\NewTechnologies\obj\Debug\NewTechn.25F7F695.Up2Date
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe.config
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.pdb
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.xml
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.AssemblyReference.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.exe.config
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\App.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_Content.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.lref
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\App.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.g.resources
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.Properties.Resources.resources
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.GenerateResource.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.CoreCompileInputs.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechn.25F7F695.Up2Date
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.exe
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.pdb
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditPartnerWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditPartnerWindow.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.AssemblyReference.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditPartnerWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\EditPartnerWindow.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MainWindow.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\App.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_Content.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies_MarkupCompile.lref
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.exe
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.pdb
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe.config
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.exe
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\NewTechnologies.pdb
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.xml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\App.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.g.resources
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.Properties.Resources.resources
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.GenerateResource.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.csproj.CoreCompileInputs.cache
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechn.25F7F695.Up2Date
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\SalesHistoryWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\SalesHistoryWindow.g.cs
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\NewTechnologies.exe.config
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MaterialCalculatorWindow.baml
+C:\Users\v_gas\OneDrive\Рабочий стол\всякое\Модули 2\NewTechnologies\NewTechnologies\obj\Debug\Windows\MaterialCalculatorWindow.g.cs

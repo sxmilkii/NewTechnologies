@@ -1,0 +1,54 @@
+﻿<Window x:Class="NewTechnologies.SalesHistoryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="История продаж"
+        Height="500" Width="700"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResize">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#FF6B9D" Padding="15">
+            <TextBlock x:Name="TitleText" 
+                       Text="История продаж" 
+                       Foreground="White" 
+                       FontSize="16" 
+                       FontWeight="Bold"/>
+        </Border>
+
+        <TextBox Grid.Row="1" 
+                 x:Name="HistoryTextBox" 
+                 Margin="10"
+                 TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 HorizontalScrollBarVisibility="Auto"
+                 IsReadOnly="True"
+                 FontFamily="Consolas"
+                 FontSize="12"
+                 BorderThickness="0"/>
+
+        <Border Grid.Row="2" Background="#F0F0F0" Padding="10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="CopyButton"
+                        Content="Копировать"
+                        Background="#FF6B9D"
+                        Foreground="White"
+                        Padding="15,8"
+                        Click="CopyButton_Click"/>
+
+                <Button x:Name="CloseButton"
+                        Content="Закрыть"
+                        Background="#CCCCCC"
+                        Foreground="#333333"
+                        Padding="15,8"
+                        Margin="10,0,0,0"
+                        Click="CloseButton_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,124 @@
+﻿<Window x:Class="NewTechnologies.MaterialCalculatorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Калькулятор материалов для производства"
+        Height="500" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0"
+                   Text="Расчет материалов для производства"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Foreground="#FF6B9D"
+                   Margin="0,0,0,15"/>
+
+        <!-- Тип продукции (ComboBox) -->
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Тип продукции:" 
+                       Foreground="#333333"
+                       Margin="0,0,0,5"/>
+            <ComboBox x:Name="ProductTypeComboBox" 
+                      DisplayMemberPath="Name"
+                      Padding="5"/>
+        </StackPanel>
+
+        <!-- Тип материала (ComboBox) -->
+        <StackPanel Grid.Row="2" Margin="0,0,0,10">
+            <TextBlock Text="Тип материала:" 
+                       Foreground="#333333"
+                       Margin="0,0,0,5"/>
+            <ComboBox x:Name="MaterialTypeComboBox" 
+                      DisplayMemberPath="Name"
+                      Padding="5"/>
+        </StackPanel>
+
+        <!-- Количество продукции -->
+        <StackPanel Grid.Row="3" Margin="0,0,0,10">
+            <TextBlock Text="Количество продукции (шт.):" 
+                       Foreground="#333333"
+                       Margin="0,0,0,5"/>
+            <TextBox x:Name="QuantityTextBox" 
+                     Text=""
+                     Padding="5"/>
+        </StackPanel>
+
+        <!-- Параметр 1 -->
+        <StackPanel Grid.Row="4" Margin="0,0,0,10">
+            <TextBlock Text="Параметр 1 (длина в см):" 
+                       Foreground="#333333"
+                       Margin="0,0,0,5"/>
+            <TextBox x:Name="Parameter1TextBox" 
+                     Text=""
+                     Padding="5" TextChanged="Parameter1TextBox_TextChanged"/>
+        </StackPanel>
+
+        <!-- Параметр 2 -->
+        <StackPanel Grid.Row="5" Margin="0,0,0,10">
+            <TextBlock Text="Параметр 2 (ширина в см):" 
+                       Foreground="#333333"
+                       Margin="0,0,0,5"/>
+            <TextBox x:Name="Parameter2TextBox" 
+                     Text=""
+                     Padding="5"/>
+        </StackPanel>
+
+        <!-- Результат -->
+        <Border Grid.Row="6" 
+                Background="#F8F9FA" 
+                BorderBrush="#DEE2E6" 
+                BorderThickness="1"
+                Padding="10"
+                Margin="0,0,0,15">
+            <StackPanel>
+                <TextBlock Text="Результат расчета:" 
+                           FontWeight="Bold"
+                           Foreground="#333333"
+                           Margin="0,0,0,5"/>
+                <TextBlock x:Name="ResultText" 
+                           Text="Введите данные и нажмите 'Рассчитать'"
+                           Foreground="#666666"
+                           TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Информация -->
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="8" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Right"
+                    Margin="0,15,0,0">
+            <Button x:Name="CalculateButton"
+                    Content="Рассчитать"
+                    Background="#FF6B9D"
+                    Foreground="White"
+                    Padding="20,10"
+                    Margin="0,0,10,0"
+                    Cursor="Hand"
+                    Click="CalculateButton_Click"/>
+
+            <Button x:Name="CloseButton"
+                    Content="Закрыть"
+                    Background="#CCCCCC"
+                    Foreground="#333333"
+                    Padding="20,10"
+                    Cursor="Hand"
+                    Click="CloseButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

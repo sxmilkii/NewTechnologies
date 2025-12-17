@@ -1,0 +1,93 @@
+﻿<Window x:Class="NewTechnologies.EditPartnerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Height="500" Width="500"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                   Text="Редактирование партнера" 
+                   FontSize="20" 
+                   FontWeight="Bold" 
+                   Foreground="#FF6B9D"
+                   Margin="0,0,0,20"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Наименование партнера:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="PartnerNameTextBox" MaxLength="100"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Тип партнера:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <ComboBox x:Name="PartnerTypeComboBox" DisplayMemberPath="Name"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Рейтинг:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="RatingTextBox"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Адрес:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="AddressTextBox" MaxLength="200"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="ФИО директора:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBox Grid.Column="0" x:Name="SurnameTextBox" MaxLength="50" Margin="0,0,5,0"/>
+                        <TextBox Grid.Column="1" x:Name="NameTextBox" MaxLength="50" Margin="5,0,5,0"/>
+                        <TextBox Grid.Column="2" x:Name="MiddleNameTextBox" MaxLength="50" Margin="5,0,0,0"/>
+                    </Grid>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Телефон:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="PhoneTextBox" MaxLength="20"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Email:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="EmailTextBox" MaxLength="100"/>
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="ИНН:" Foreground="#333333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="INNTextBox" MaxLength="11"/>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="SaveButton" 
+                    Content="Сохранить" 
+                    Background="#FF6B9D" 
+                    Foreground="White" 
+                    Padding="20,10" 
+                    Margin="0,0,10,0"
+                    Cursor="Hand"
+                    Click="SaveButton_Click"/>
+            <Button x:Name="CancelButton" 
+                    Content="Отмена" 
+                    Background="#CCCCCC" 
+                    Foreground="#333333" 
+                    Padding="20,10" 
+                    Cursor="Hand"
+                    Click="CancelButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
